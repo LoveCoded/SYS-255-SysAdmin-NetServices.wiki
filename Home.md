@@ -1,4 +1,4 @@
-# **Lab 01 - Environment Setup**
+# **Week 1 Material**
 ### [Lab #1 - Environment Setup](https://github.com/LoveCoded/SYS-255/wiki/Lab-%231-%E2%80%90-Environment-Setup)
-# **Lab 02 - ADDS**
+# **Week 2 Material**
 ### [Lab #2 - ADDS](https://github.com/LoveCoded/SYS-255/wiki/Lab-%232-%E2%80%90-ADDS)
