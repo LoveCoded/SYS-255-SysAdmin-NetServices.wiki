@@ -1,2 +1,0 @@
-Assignment Linux
-jnkjn
