@@ -7,6 +7,7 @@
 
 ## **Week 3 Material**
 ### [Assignment Linux](https://github.com/LoveCoded/SYS-255/wiki/Assignment-Linux)
+### [Lab #3 - Linux](https://github.com/LoveCoded/SYS-255-SysAdmin-NetServices/wiki/Lab-%233-%E2%80%90-Linux)
 
 ## **Week 4 Material**
 
