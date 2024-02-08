@@ -1,3 +1,5 @@
+# Notes
+
 # **Week 1 Material**
 ### [Lab #1 - Environment Setup](https://github.com/LoveCoded/SYS-255/wiki/Lab-%231-%E2%80%90-Environment-Setup)
 # **Week 2 Material**
