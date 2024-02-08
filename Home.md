@@ -3,4 +3,4 @@
 # **Week 2 Material**
 ### [Lab #2 - ADDS](https://github.com/LoveCoded/SYS-255/wiki/Lab-%232-%E2%80%90-ADDS)
 # **Week 3 Material**
-### [Assignment Linux](https://github.com/LoveCoded/SYS-255/wiki/Lab-%232-%E2%80%90-ADDS)
+### [Assignment Linux](https://github.com/LoveCoded/SYS-255/wiki/Assignment-Linux)
