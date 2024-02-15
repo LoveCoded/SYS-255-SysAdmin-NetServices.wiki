@@ -11,7 +11,7 @@
 
 ## **Week 4 Material**
 ### [Linux File Permissions](https://github.com/LoveCoded/SYS-255-SysAdmin-NetServices/wiki/Linux-File-Permissions)
-
+### [Securing SSH](https://github.com/LoveCoded/SYS-255-SysAdmin-NetServices/wiki/Securing-SSH)
 ***
 # Notes
 ## **Week 1 Material**
