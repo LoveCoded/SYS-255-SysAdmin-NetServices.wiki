@@ -1,0 +1,3 @@
+# How to Secure SSH from Remote Root Access on Centos.
+
+As followed in the article, I used root to navigate to the `/etc/ssh/sshd/config` location using `vi` `(command: vi /etc/ssh/sshd_config)` then I scrolled to find the `PermitRootLogin yes` location and replaced the "yes" with "no" and deleted the hashtag that preceeded the location. I then restarted my system using the CTRL+ALT+DEL on my VM and it saved. 
