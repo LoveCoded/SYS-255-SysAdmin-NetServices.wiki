@@ -10,7 +10,7 @@
 ### [Lab #3 - Linux](https://github.com/LoveCoded/SYS-255-SysAdmin-NetServices/wiki/Lab-%233-%E2%80%90-Linux)
 
 ## **Week 4 Material**
-[Linux File Permissions](https://github.com/LoveCoded/SYS-255-SysAdmin-NetServices/wiki/Linux-File-Permissions)
+### [Linux File Permissions](https://github.com/LoveCoded/SYS-255-SysAdmin-NetServices/wiki/Linux-File-Permissions)
 ***
 # Notes
 ## **Week 1 Material**
