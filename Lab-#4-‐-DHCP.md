@@ -11,7 +11,7 @@ DHCP allows for network admins to manage the devices in a network (in both LAN a
 
 Before a client can get a new DHCP address, it must terminate its lease with the previous DHCP server/last address. 
 
-## DORA - DHCP Handshake
+### DORA - DHCP Handshake
 Discover (CLIENT SIDE) - client sends out a DHCP discover message to identify DHCP servers. 
 
 Offer (SERVER SIDE) - DHCP server responds with available IP addresses for the client and options to select. 
