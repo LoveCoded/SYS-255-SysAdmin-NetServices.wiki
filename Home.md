@@ -14,6 +14,9 @@
 ### [Securing SSH](https://github.com/LoveCoded/SYS-255-SysAdmin-NetServices/wiki/Securing-SSH)
 ### [Lab #4 - DHCP](https://github.com/LoveCoded/SYS-255-SysAdmin-NetServices/wiki/Lab-%234-%E2%80%90-DHCP)
 ***
+
+## **Week 4 Material**
+
 # Notes
 ## **Week 1 Material**
 ### [DHCP + SSH + Linux Permissions Notes](https://github.com/LoveCoded/SYS-255-SysAdmin-NetServicesTJ/wiki/DHCP---SSH---Linux-Permissions-Notes)
